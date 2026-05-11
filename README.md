@@ -2,7 +2,7 @@
 
 A powerful recruitment tool that helps job seekers optimize their resumes. Using **Grok AI (xAI)**, this application analyzes resumes against job descriptions to provide ATS scores and actionable feedback.
 
-🌐 **Live Demo:** [https://cv-check-ai.netlify.app](https://cv-check-ai.netlify.app)
+🌐 **Live Demo:** comming soon
 
 ---
 
